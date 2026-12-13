@@ -1,14 +1,15 @@
 package patinhasECIA;
 import java.util.ArrayList;
+import java.time.LocalDateTime;
 
 public class Consulta {
 	private String nomeAnimal;
-	private int data;
+	private LocalDateTime data;
 	private ArrayList<Procedimento> listaProcedimentos = new ArrayList<Procedimento>();
 	private String nomeVeterinario;
 	private double total;
 	
-	public Consulta(String nomeAnimal, int data, String nomeVeterinario) {
+	public Consulta(String nomeAnimal, LocalDateTime data, String nomeVeterinario) {
 		this.nomeAnimal = nomeAnimal;
 		this.data = data;
 		this.nomeVeterinario = nomeVeterinario;
@@ -23,11 +24,11 @@ public class Consulta {
 		this.nomeAnimal = nomeAnimal;
 	}
 
-	public int getData() {
+	public LocalDateTime getData() {
 		return data;
 	}
 
-	public void setData(int data) {
+	public void setData(LocalDateTime data) {
 		this.data = data;
 	}
 
